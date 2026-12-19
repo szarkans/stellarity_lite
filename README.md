@@ -110,4 +110,8 @@ Found any other bugs? Contact `@szarkans` at Discord or `@szarkan` at Telegram.
 
 ## License
 
-Permission to release Stellarity Lite under MIT license was granted by kohara (original Stellarity author) via Discord DM on 15 March 2026, 1:44 (AM).
+Stellarity Lite in this repository is distributed under [MITNC-1.0](LICENSE), a source-available license. Copyright (c) 2026 szarkan & kohara. This covers the fork, including Stellarity material licensed for use in it with kohara's permission.
+
+This does not change the [upstream Stellarity license](https://github.com/Prismatic-Shards/Stellarity/blob/57780e739f7216d7c321720e0755b1a5ad39c9c0/LICENSE.md) or grant rights to Minecraft assets, trademarks, or other third-party material outside that permission. Separate third-party notices and terms still apply.
+
+Earlier versions keep the terms under which they were published. See the [previous MIT license](https://github.com/szarkans/stellarity_lite/blob/4fd4315f66c525e7ee72e8c4375b90b9f4924a2a/LICENSE).
