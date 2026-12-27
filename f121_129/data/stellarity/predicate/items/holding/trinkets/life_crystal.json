@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:amethyst_shard"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"life_crystal\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:amethyst_shard"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"life_crystal\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

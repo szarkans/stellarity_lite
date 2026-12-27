@@ -1,0 +1,46 @@
+{
+	"type": "minecraft:add",
+	"left": -0.234375,
+	"right": {
+		"type": "minecraft:mul",
+		"left": {
+			"type": "minecraft:gradient",
+			"from_coordinate": 4,
+			"to_coordinate": 32,
+			"from_value": 0,
+			"to_value": 1,
+			"axis": "y"
+		},
+		"right": {
+			"type": "minecraft:add",
+			"left": 0.234375,
+			"right": {
+				"type": "minecraft:add",
+				"left": -23.4375,
+				"right": {
+					"type": "minecraft:mul",
+					"left": {
+						"type": "minecraft:gradient",
+						"from_coordinate": 56,
+						"to_coordinate": 312,
+						"from_value": 1,
+						"to_value": 0,
+						"axis": "y"
+					},
+					"right": {
+						"type": "minecraft:add",
+						"left": 23.4375,
+						"right": {
+							"type": "minecraft:add",
+							"left": -0.703125,
+							"right": {
+								"type": "minecraft:cache",
+								"input": "minecraft:end/islands"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

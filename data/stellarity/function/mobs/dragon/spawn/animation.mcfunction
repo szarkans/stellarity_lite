@@ -34,16 +34,16 @@ execute if score @s stellarity.dragon.respawn_animation_progress matches 470 as 
 execute if score @s stellarity.dragon.respawn_animation_progress matches 500 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run function stellarity:mobs/dragon/spawn/crystal_beam/0
 
 # place crystal
-execute if score @s stellarity.dragon.respawn_animation_progress matches 230 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 63 101 0 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 260 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 50 106 36 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 290 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 18 95 59 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 320 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -19 107 59 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 350 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -51 106 36 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 380 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -63 94 0 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 410 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -51 101 -39 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 440 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -19 97 -60 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 470 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 18 88 -60 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
-execute if score @s stellarity.dragon.respawn_animation_progress matches 500 as @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 50 96 -39 {ShowBottom:1b,Tags:["fe.new_crystal"],beam_target:[0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 230 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 63 101 0 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 260 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 50 106 36 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 290 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 18 95 59 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 320 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -19 107 59 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 350 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -51 106 36 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 380 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -63 94 0 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 410 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -51 101 -39 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 440 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal -19 97 -60 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 470 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 18 88 -60 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
+execute if score @s stellarity.dragon.respawn_animation_progress matches 500 if entity @e[type=minecraft:end_crystal,distance=..5,tag=fe.respawn_crystal] run summon minecraft:end_crystal 50 96 -39 {ShowBottom:1b,Tags:["fe.new_crystal","stellarity.ritual_spike"],beam_target:[I;0,128,0]}
 
 # Crystal cages
 execute if score @s stellarity.dragon.respawn_animation_progress matches 290 positioned 18 94 59 run function stellarity:mobs/dragon/spawn/repair_cage
@@ -52,7 +52,7 @@ execute if score @s stellarity.dragon.respawn_animation_progress matches 440 pos
 execute if score @s stellarity.dragon.respawn_animation_progress matches 500 positioned 50 95 -39 run function stellarity:mobs/dragon/spawn/repair_cage
 
 # Crystal replacement
-execute as @e[type=minecraft:end_crystal,tag=fe.new_crystal] at @s run function stellarity:mobs/dragon/spawn/replace_crystal
+execute as @e[type=minecraft:end_crystal,tag=fe.new_crystal,tag=stellarity.ritual_spike,distance=..100] at @s run function stellarity:mobs/dragon/spawn/replace_crystal
 
 # Beam at the end
 execute if score @s stellarity.dragon.respawn_animation_progress matches 531 run playsound minecraft:entity.warden.sonic_charge block @a[distance=0..] ~ ~ ~ 2 0.5

@@ -1,1 +1,1 @@
-data merge entity @s {beam_target:[-62,93,0]}
+data merge entity @s {beam_target:[I;-62,93,0]}

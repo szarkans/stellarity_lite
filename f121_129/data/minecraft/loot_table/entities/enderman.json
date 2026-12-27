@@ -1,0 +1,129 @@
+{
+	"type": "minecraft:entity",
+	"pools": [
+		{
+			"rolls": 1,
+			"bonus_rolls": 0,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:ender_pearl",
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"dimension": "minecraft:the_nether"
+										}
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:chorus_fruit"
+						}
+					]
+				}
+			],
+			"condition": {
+				"type": "minecraft:all_of",
+				"terms": [
+					{
+						"type": "minecraft:inverted",
+						"term": {
+							"type": "minecraft:location_check",
+							"predicate": {
+								"dimension": "minecraft:the_end"
+							}
+						}
+					}
+				]
+			},
+			"modifier": [
+				{
+					"type": "minecraft:set_count",
+					"count": {
+						"type": "minecraft:uniform",
+						"min": 0,
+						"max": 1
+					}
+				},
+				{
+					"type": "minecraft:enchanted_count_increase",
+					"enchantment": "minecraft:looting",
+					"count": {
+						"type": "minecraft:uniform",
+						"min": 0,
+						"max": 1
+					}
+				}
+			]
+		},
+		{
+			"rolls": {
+				"type": "minecraft:uniform",
+				"min": 0,
+				"max": 1
+			},
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:ender_eye",
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:random_chance",
+										"chance": 0.2
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:ender_pearl",
+							"modifier": [
+								{
+									"type": "minecraft:set_count",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 0,
+										"max": 1
+									}
+								},
+								{
+									"type": "minecraft:enchanted_count_increase",
+									"enchantment": "minecraft:looting",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 0,
+										"max": 1
+									}
+								}
+							]
+						}
+					]
+				}
+			],
+			"condition": {
+				"type": "minecraft:all_of",
+				"terms": [
+					{
+						"type": "minecraft:location_check",
+						"predicate": {
+							"dimension": "minecraft:the_end"
+						}
+					}
+				]
+			}
+		}
+	]
+}

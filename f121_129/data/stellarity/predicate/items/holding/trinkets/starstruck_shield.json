@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:shield"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"starstruck_shield\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:shield"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"starstruck_shield\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

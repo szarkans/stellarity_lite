@@ -1,0 +1,940 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:red_sandstone",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:badlands",
+												"minecraft:eroded_badlands",
+												"minecraft:wooded_badlands"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 1,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:sandstone",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:desert"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 2,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:oak_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:forest"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 3,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:spruce_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:taiga",
+												"minecraft:old_growth_pine_taiga",
+												"minecraft:old_growth_spruce_taiga"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 4,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:red_mushroom_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:mushroom_fields"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 5,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:prismarine",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:cold_ocean",
+												"minecraft:deep_cold_ocean",
+												"minecraft:ocean",
+												"minecraft:deep_ocean",
+												"minecraft:frozen_ocean",
+												"minecraft:deep_frozen_ocean",
+												"minecraft:river"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 6,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:horn_coral_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:lukewarm_ocean",
+												"minecraft:deep_lukewarm_ocean",
+												"minecraft:warm_ocean"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 7,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:acacia_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:savanna",
+												"minecraft:savanna_plateau",
+												"minecraft:windswept_savanna"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 8,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:stone",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:windswept_hills",
+												"minecraft:windswept_forest",
+												"minecraft:windswept_gravelly_hills",
+												"minecraft:stony_shore",
+												"minecraft:stony_peaks"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 9,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:snow_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:frozen_peaks",
+												"minecraft:frozen_river",
+												"minecraft:snowy_plains",
+												"minecraft:ice_spikes",
+												"minecraft:snowy_taiga",
+												"minecraft:jagged_peaks",
+												"minecraft:snowy_slopes",
+												"minecraft:grove"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 10,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:dripstone_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:dripstone_caves"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 11,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:moss_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:lush_caves"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 12,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:grass_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:meadow",
+												"minecraft:plains",
+												"minecraft:sunflower_plains"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 13,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:honey_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:flower_forest"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 14,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:jungle_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:jungle",
+												"minecraft:bamboo_jungle",
+												"minecraft:sparse_jungle"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 15,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:birch_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:birch_forest",
+												"minecraft:old_growth_birch_forest"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 16,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:sand",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:beach"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 17,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:mangrove_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:swamp",
+												"minecraft:mangrove_swamp"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 18,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:sculk",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:deep_dark"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 19,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:cherry_leaves",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:cherry_grove"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": 20,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:netherrack",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:nether_wastes"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": -10,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:nether_wart_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:crimson_forest"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": -11,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:warped_wart_block",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:warped_forest"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": -12,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:soul_sand",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:soul_sand_valley"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": -13,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:basalt",
+					"condition": {
+						"type": "minecraft:all_of",
+						"terms": [
+							{
+								"type": "minecraft:any_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:basalt_deltas"
+											]
+										}
+									}
+								]
+							}
+						]
+					},
+					"modifier": [
+						{
+							"type": "minecraft:set_attributes",
+							"modifiers": [
+								{
+									"attribute": "minecraft:max_health",
+									"id": "stellarity:pandoras_barrel_biome",
+									"amount": -14,
+									"operation": "add_value",
+									"slot": "mainhand"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

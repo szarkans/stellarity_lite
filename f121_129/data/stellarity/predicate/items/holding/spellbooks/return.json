@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:knowledge_book"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"book_of_return\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:knowledge_book"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"book_of_return\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,1 @@
+execute in minecraft:the_end positioned 0 64 0 as @e[type=minecraft:ender_dragon,distance=..256,tag=!fe.boss,tag=!fe.ender_dragon,tag=!fe.init,tag=!fe.mob,predicate=stellarity:locations/dragons_den/in_biome] run function stellarity:mobs/dragon/butcher/kill

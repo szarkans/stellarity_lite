@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:fishing_rod"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"fisher_of_voids\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:fishing_rod"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"fisher_of_voids\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

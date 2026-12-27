@@ -1,0 +1,68 @@
+{
+	"temperature": 0.8,
+	"downfall": 0.4,
+	"has_precipitation": false,
+	"effects": {
+		"sky_color": 0,
+		"fog_color": 0,
+		"water_color": 16711680,
+		"water_fog_color": 16711680,
+		"grass_color": 12860219,
+		"foliage_color": 12860219,
+		"ambient_sound": {
+			"sound_id": "stellarity:ambient.end.dark"
+		},
+		"mood_sound": {
+			"sound": "ambient.crimson_forest.mood",
+			"tick_delay": 1200,
+			"block_search_extent": 6,
+			"offset": 2
+		},
+		"additions_sound": {
+			"sound": "ambient.warped_forest.additions",
+			"tick_chance": 0.00111
+		},
+		"particle": {
+			"options": {
+				"type": "crimson_spore"
+			},
+			"probability": 0.0056
+		}
+	},
+	"carvers": [],
+	"features": [
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[]
+	],
+	"attributes": {
+		"minecraft:gameplay/natural_mob_spawns": {
+			"spawns_by_category": {
+				"monster": [
+					{
+						"type": "minecraft:cave_spider",
+						"weight": 20,
+						"count": {
+							"type": "minecraft:uniform",
+							"min_inclusive": 2,
+							"max_inclusive": 3
+						}
+					},
+					{
+						"type": "minecraft:zombified_piglin",
+						"weight": 42,
+						"count": 4
+					}
+				]
+			},
+			"spawn_costs": {}
+		}
+	}
+}

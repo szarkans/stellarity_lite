@@ -1,0 +1,33 @@
+{
+	"type": "minecraft:add",
+	"left": {
+		"type": "minecraft:mul",
+		"left": 0.8,
+		"right": {
+			"type": "minecraft:mul",
+			"left": {
+				"type": "minecraft:add",
+				"left": "stellarity:climate/depth",
+				"right": {
+					"type": "minecraft:mul",
+					"left": "stellarity:jaggedness",
+					"right": {
+						"type": "minecraft:half_negative",
+						"input": {
+							"type": "minecraft:mul",
+							"left": "stellarity:factor",
+							"right": {
+								"type": "minecraft:noise",
+								"noise": "minecraft:jagged",
+								"xz_scale": 1500,
+								"y_scale": 0
+							}
+						}
+					}
+				}
+			},
+			"right": "stellarity:factor"
+		}
+	},
+	"right": "stellarity:base_3d_noise"
+}

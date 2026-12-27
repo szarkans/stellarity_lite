@@ -1,0 +1,77 @@
+{
+  "fallback": "empty",
+  "elements": [
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/1/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/2/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/3/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/4/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/5/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/6/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/7/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/normal/8/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ]
+}

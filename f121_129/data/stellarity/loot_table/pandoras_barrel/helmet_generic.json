@@ -1,0 +1,119 @@
+{
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:end_stone",
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"dimension": "minecraft:the_end"
+										}
+									}
+								]
+							},
+							"modifier": [
+								{
+									"type": "minecraft:set_attributes",
+									"modifiers": [
+										{
+											"attribute": "minecraft:max_health",
+											"id": "stellarity:pandoras_barrel_biome",
+											"amount": -3,
+											"operation": "add_value",
+											"slot": "mainhand"
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:netherrack",
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"dimension": "minecraft:the_nether"
+										}
+									}
+								]
+							},
+							"modifier": [
+								{
+									"type": "minecraft:set_attributes",
+									"modifiers": [
+										{
+											"attribute": "minecraft:max_health",
+											"id": "stellarity:pandoras_barrel_biome",
+											"amount": -2,
+											"operation": "add_value",
+											"slot": "mainhand"
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:grass_block",
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"dimension": "minecraft:overworld"
+										}
+									}
+								]
+							},
+							"modifier": [
+								{
+									"type": "minecraft:set_attributes",
+									"modifiers": [
+										{
+											"attribute": "minecraft:max_health",
+											"id": "stellarity:pandoras_barrel_biome",
+											"amount": -1,
+											"operation": "add_value",
+											"slot": "mainhand"
+										}
+									]
+								}
+							]
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:stone",
+							"modifier": [
+								{
+									"type": "minecraft:set_attributes",
+									"modifiers": [
+										{
+											"attribute": "minecraft:max_health",
+											"id": "stellarity:pandoras_barrel_biome",
+											"amount": -1,
+											"operation": "add_value",
+											"slot": "mainhand"
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

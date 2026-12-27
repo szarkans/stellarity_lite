@@ -1,0 +1,42 @@
+{
+	"feature": "stellarity:ash/grass",
+	"placement": [
+		{
+			"type": "minecraft:count_on_every_layer",
+			"count": 30
+		},
+		{
+			"type": "minecraft:count",
+			"count": 20
+		},
+		{
+			"type": "minecraft:offset",
+			"x": 5,
+			"z": 5,
+			"y": 3
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:all_of",
+				"predicates": [
+					{
+						"type": "minecraft:matching_blocks",
+						"blocks": [
+							"minecraft:air"
+						]
+					},
+					{
+						"type": "would_survive",
+						"state": {
+							"id": "minecraft:short_grass"
+						}
+					}
+				]
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

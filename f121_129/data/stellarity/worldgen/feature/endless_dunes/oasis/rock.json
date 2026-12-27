@@ -1,0 +1,62 @@
+{
+	"type": "minecraft:random_selector",
+	"features": [
+		{
+			"chance": 0.1,
+			"feature": {
+				"feature": {
+					"type": "minecraft:simple_random_selector",
+					"features": [
+						{
+							"feature": {
+								"type": "minecraft:block_blob",
+								"state": {
+									"id": "minecraft:cobblestone"
+								},
+								"can_place_on": {
+									"type": "minecraft:true"
+								}
+							},
+							"placement": []
+						},
+						{
+							"feature": {
+								"type": "minecraft:block_blob",
+								"state": {
+									"id": "minecraft:mossy_cobblestone"
+								},
+								"can_place_on": {
+									"type": "minecraft:true"
+								}
+							},
+							"placement": []
+						}
+					]
+				},
+				"placement": [
+					{
+						"type": "minecraft:count",
+						"count": 1
+					},
+					{
+						"type": "minecraft:offset",
+						"x": 11,
+						"z": 11,
+						"y": 4
+					},
+					{
+						"type": "minecraft:heightmap",
+						"heightmap": "OCEAN_FLOOR"
+					}
+				]
+			}
+		}
+	],
+	"default": {
+		"feature": {
+			"type": "minecraft:no_op",
+			"config": {}
+		},
+		"placement": []
+	}
+}

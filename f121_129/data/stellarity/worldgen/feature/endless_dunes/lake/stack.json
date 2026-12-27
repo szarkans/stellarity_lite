@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:simple_random_selector",
+	"features": [
+		{
+			"feature": "stellarity:endless_dunes/lake/lake",
+			"placement": []
+		},
+		{
+			"feature": "stellarity:endless_dunes/lake/vegetation",
+			"placement": []
+		},
+		{
+			"feature": "stellarity:endless_dunes/lake/vegetation_water",
+			"placement": []
+		}
+	]
+}

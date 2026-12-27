@@ -1,0 +1,43 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:crossbow"
+						],
+						"components": {
+							"minecraft:custom_data": {
+								"stellarity.special_item": "clockwork_crossbow"
+							},
+							"minecraft:charged_projectiles": []
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:crossbow"
+						],
+						"components": {
+							"minecraft:custom_data": {
+								"stellarity.special_item": "clockwork_crossbow"
+							},
+							"minecraft:charged_projectiles": []
+						}
+					}
+				}
+			}
+		}
+	]
+}

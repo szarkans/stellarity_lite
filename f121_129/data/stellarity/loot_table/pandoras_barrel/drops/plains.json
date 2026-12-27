@@ -1,0 +1,116 @@
+{
+	"pools": [
+		{
+			"rolls": {
+				"type": "minecraft:uniform",
+				"min": 6,
+				"max": 8
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"weight": 8,
+					"name": "minecraft:short_grass",
+					"modifier": [
+						{
+							"type": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 4,
+								"max": 9
+							},
+							"add": false
+						}
+					]
+				},
+				{
+					"type": "minecraft:group",
+					"children": [
+						{
+							"type": "minecraft:tag",
+							"weight": 8,
+							"items": "#stellarity:pandoras_barrel/flowers/plains",
+							"expand": true,
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:any_of",
+										"terms": [
+											{
+												"type": "minecraft:location_check",
+												"predicate": {
+													"biomes": [
+														"minecraft:plains",
+														"minecraft:meadow"
+													]
+												}
+											}
+										]
+									}
+								]
+							},
+							"modifier": [
+								{
+									"type": "minecraft:set_count",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 2,
+										"max": 4
+									},
+									"add": false
+								}
+							]
+						},
+						{
+							"type": "minecraft:tag",
+							"weight": 10,
+							"items": "#stellarity:pandoras_barrel/flowers/sunflower_plains",
+							"expand": true,
+							"condition": {
+								"type": "minecraft:all_of",
+								"terms": [
+									{
+										"type": "minecraft:location_check",
+										"predicate": {
+											"biomes": [
+												"minecraft:sunflower_plains"
+											]
+										}
+									}
+								]
+							},
+							"modifier": [
+								{
+									"type": "minecraft:set_count",
+									"count": {
+										"type": "minecraft:uniform",
+										"min": 2,
+										"max": 4
+									},
+									"add": false
+								}
+							]
+						}
+					]
+				},
+				{
+					"type": "minecraft:item",
+					"weight": 4,
+					"name": "minecraft:tall_grass",
+					"modifier": [
+						{
+							"type": "minecraft:set_count",
+							"count": {
+								"type": "minecraft:uniform",
+								"min": 3,
+								"max": 6
+							},
+							"add": false
+						}
+					]
+				}
+			]
+		}
+	]
+}

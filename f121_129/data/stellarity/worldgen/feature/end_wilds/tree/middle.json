@@ -1,0 +1,58 @@
+{
+	"type": "minecraft:tree",
+	"ignore_vines": true,
+	"minimum_size": {
+		"type": "minecraft:two_layers_feature_size"
+	},
+	"trunk_provider": {
+		"type": "minecraft:simple",
+		"state": {
+			"id": "minecraft:oak_wood",
+			"properties": {
+				"axis": "y"
+			}
+		}
+	},
+	"foliage_provider": {
+		"type": "minecraft:simple",
+		"state": {
+			"id": "minecraft:air"
+		}
+	},
+	"trunk_placer": {
+		"type": "minecraft:straight_trunk_placer",
+		"base_height": 5,
+		"height_rand_a": 0,
+		"height_rand_b": 2
+	},
+	"foliage_placer": {
+		"type": "minecraft:blob_foliage_placer",
+		"radius": 0,
+		"offset": 0,
+		"height": 0
+	},
+	"decorators": [],
+	"below_trunk_provider": {
+		"type": "minecraft:rule_based",
+		"rules": [
+			{
+				"if_true": {
+					"type": "minecraft:not",
+					"predicate": {
+						"type": "minecraft:matching_block_tag",
+						"tag": "minecraft:cannot_replace_below_tree_trunk"
+					}
+				},
+				"then": {
+					"type": "minecraft:simple",
+					"state": {
+						"id": "minecraft:oak_wood",
+						"properties": {
+							"axis": "y"
+						}
+					}
+				}
+			}
+		]
+	}
+}

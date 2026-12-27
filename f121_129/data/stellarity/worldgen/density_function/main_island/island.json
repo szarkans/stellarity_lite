@@ -1,0 +1,39 @@
+{
+	"type": "minecraft:add",
+	"left": -0.234375,
+	"right": {
+		"type": "minecraft:mul",
+		"left": {
+			"type": "minecraft:gradient",
+			"from_coordinate": -4,
+			"to_coordinate": 32,
+			"from_value": 0,
+			"to_value": 1,
+			"axis": "y"
+		},
+		"right": {
+			"type": "minecraft:add",
+			"left": 0.234375,
+			"right": {
+				"type": "minecraft:add",
+				"left": -23.4375,
+				"right": {
+					"type": "minecraft:mul",
+					"left": {
+						"type": "minecraft:gradient",
+						"from_coordinate": 45,
+						"to_coordinate": 270,
+						"from_value": 1,
+						"to_value": 0,
+						"axis": "y"
+					},
+					"right": {
+						"type": "minecraft:add",
+						"left": 23.4375,
+						"right": "stellarity:main_island/sloped_cheese"
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:block_blob",
+  "state": {
+    "id": "minecraft:diorite"
+  },
+  "can_place_on": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:diorite",
+      "minecraft:calcite",
+      "minecraft:end_stone",
+      "minecraft:grass_block",
+      "minecraft:dirt",
+      "minecraft:coarse_dirt"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:popped_chorus_fruit"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"dragons_eye\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:popped_chorus_fruit"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"dragons_eye\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

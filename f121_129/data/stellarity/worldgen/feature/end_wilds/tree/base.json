@@ -1,0 +1,100 @@
+{
+	"type": "minecraft:tree",
+	"ignore_vines": true,
+	"minimum_size": {
+		"type": "minecraft:two_layers_feature_size",
+		"limit": 0,
+		"lower_size": 0,
+		"upper_size": 0
+	},
+	"trunk_provider": {
+		"type": "minecraft:simple",
+		"state": {
+			"id": "minecraft:oak_wood",
+			"properties": {
+				"axis": "y"
+			}
+		}
+	},
+	"foliage_provider": {
+		"type": "minecraft:simple",
+		"state": {
+			"id": "minecraft:air"
+		}
+	},
+	"root_placer": {
+		"type": "minecraft:mangrove_root_placer",
+		"root_provider": {
+			"type": "minecraft:simple",
+			"state": {
+				"id": "minecraft:oak_wood",
+				"properties": {
+					"axis": "y"
+				}
+			}
+		},
+		"trunk_offset_y": {
+			"type": "minecraft:uniform",
+			"min_inclusive": 2,
+			"max_inclusive": 4
+		},
+		"above_root_placement": {
+			"above_root_provider": {
+				"type": "minecraft:simple",
+				"state": {
+					"id": "minecraft:oak_wood"
+				}
+			},
+			"above_root_placement_chance": 0.25
+		},
+		"mangrove_root_placement": {
+			"max_root_width": 4,
+			"max_root_length": 15,
+			"random_skew_chance": 0.15,
+			"can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+			"muddy_roots_in": [],
+			"muddy_roots_provider": {
+				"type": "minecraft:simple",
+				"state": {
+					"id": "minecraft:cobblestone"
+				}
+			}
+		}
+	},
+	"trunk_placer": {
+		"type": "minecraft:straight_trunk_placer",
+		"base_height": 1,
+		"height_rand_a": 0,
+		"height_rand_b": 0
+	},
+	"foliage_placer": {
+		"type": "minecraft:blob_foliage_placer",
+		"radius": 0,
+		"offset": 0,
+		"height": 0
+	},
+	"decorators": [],
+	"below_trunk_provider": {
+		"type": "minecraft:rule_based",
+		"rules": [
+			{
+				"if_true": {
+					"type": "minecraft:not",
+					"predicate": {
+						"type": "minecraft:matching_block_tag",
+						"tag": "minecraft:cannot_replace_below_tree_trunk"
+					}
+				},
+				"then": {
+					"type": "minecraft:simple",
+					"state": {
+						"id": "minecraft:oak_log",
+						"properties": {
+							"axis": "y"
+						}
+					}
+				}
+			}
+		]
+	}
+}

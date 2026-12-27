@@ -1,0 +1,31 @@
+{
+	"feature": "stellarity:the_hallow/flowers",
+	"placement": [
+		{
+			"type": "minecraft:count_on_every_layer",
+			"count": 2
+		},
+		{
+			"type": "minecraft:count",
+			"count": 10
+		},
+		{
+			"type": "minecraft:offset",
+			"x": 6,
+			"z": 6,
+			"y": 2
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:air"
+				]
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

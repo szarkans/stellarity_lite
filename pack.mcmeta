@@ -1,26 +1,246 @@
 {
-	"pack": {
-		"description": [
-			{
-				"text": "This ender expansion is... lite?",
-				"color": "#CB4BFF"
-			}
-		],
-		"min_format": 94,
-		"max_format": 108
-	},
-	"overlays": {
-		"entries": [
-			{
-				"directory": "1_21_11",
-				"min_format": 89,
-				"max_format": 100
-			},
-			{
-				"directory": "26_2",
-				"min_format": 107,
-				"max_format": 108
-			}
-		]
-	}
+  "pack": {
+    "pack_format": 48,
+    "supported_formats": [
+      48,
+      129
+    ],
+    "min_format": 48,
+    "max_format": 129,
+    "description": [
+      {
+        "text": "This ender expansion is... lite?",
+        "color": "#CB4BFF"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "f48",
+        "formats": [
+          48,
+          48
+        ],
+        "min_format": 48,
+        "max_format": 48
+      },
+      {
+        "directory": "f48_81",
+        "formats": [
+          48,
+          81
+        ],
+        "min_format": 48,
+        "max_format": 81
+      },
+      {
+        "directory": "f48_88",
+        "formats": [
+          48,
+          88
+        ],
+        "min_format": 48,
+        "max_format": 88
+      },
+      {
+        "directory": "f48_94",
+        "formats": [
+          48,
+          94
+        ],
+        "min_format": 48,
+        "max_format": 94
+      },
+      {
+        "directory": "f48_101",
+        "formats": [
+          48,
+          101
+        ],
+        "min_format": 48,
+        "max_format": 101
+      },
+      {
+        "directory": "f48_107",
+        "formats": [
+          48,
+          107
+        ],
+        "min_format": 48,
+        "max_format": 107
+      },
+      {
+        "directory": "f48_121",
+        "formats": [
+          48,
+          121
+        ],
+        "min_format": 48,
+        "max_format": 121
+      },
+      {
+        "directory": "f57_81",
+        "formats": [
+          57,
+          81
+        ],
+        "min_format": 57,
+        "max_format": 81
+      },
+      {
+        "directory": "f57_94",
+        "formats": [
+          57,
+          94
+        ],
+        "min_format": 57,
+        "max_format": 94
+      },
+      {
+        "directory": "f57_107",
+        "formats": [
+          57,
+          107
+        ],
+        "min_format": 57,
+        "max_format": 107
+      },
+      {
+        "directory": "f57_129",
+        "formats": [
+          57,
+          129
+        ],
+        "min_format": 57,
+        "max_format": 129
+      },
+      {
+        "directory": "f88",
+        "formats": [
+          88,
+          88
+        ],
+        "min_format": 88,
+        "max_format": 88
+      },
+      {
+        "directory": "f88_94",
+        "formats": [
+          88,
+          94
+        ],
+        "min_format": 88,
+        "max_format": 94
+      },
+      {
+        "directory": "f88_107",
+        "formats": [
+          88,
+          107
+        ],
+        "min_format": 88,
+        "max_format": 107
+      },
+      {
+        "directory": "f88_129",
+        "formats": [
+          88,
+          129
+        ],
+        "min_format": 88,
+        "max_format": 129
+      },
+      {
+        "directory": "f94",
+        "formats": [
+          94,
+          94
+        ],
+        "min_format": 94,
+        "max_format": 94
+      },
+      {
+        "directory": "f94_129",
+        "formats": [
+          94,
+          129
+        ],
+        "min_format": 94,
+        "max_format": 129
+      },
+      {
+        "directory": "f101",
+        "formats": [
+          101,
+          101
+        ],
+        "min_format": 101,
+        "max_format": 101
+      },
+      {
+        "directory": "f101_107",
+        "formats": [
+          101,
+          107
+        ],
+        "min_format": 101,
+        "max_format": 107
+      },
+      {
+        "directory": "f101_129",
+        "formats": [
+          101,
+          129
+        ],
+        "min_format": 101,
+        "max_format": 129
+      },
+      {
+        "directory": "f107",
+        "formats": [
+          107,
+          107
+        ],
+        "min_format": 107,
+        "max_format": 107
+      },
+      {
+        "directory": "f107_129",
+        "formats": [
+          107,
+          129
+        ],
+        "min_format": 107,
+        "max_format": 129
+      },
+      {
+        "directory": "f121",
+        "formats": [
+          121,
+          121
+        ],
+        "min_format": 121,
+        "max_format": 121
+      },
+      {
+        "directory": "f121_129",
+        "formats": [
+          121,
+          129
+        ],
+        "min_format": 121,
+        "max_format": 129
+      },
+      {
+        "directory": "f129",
+        "formats": [
+          129,
+          129
+        ],
+        "min_format": 129,
+        "max_format": 129
+      }
+    ]
+  }
 }

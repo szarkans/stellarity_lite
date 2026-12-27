@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:random_selector",
+	"features": [],
+	"default": {
+		"feature": "far_end:amethyst/vegetation/crying_obsidian",
+		"placement": []
+	}
+}

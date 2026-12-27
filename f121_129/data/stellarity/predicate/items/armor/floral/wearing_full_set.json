@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:all_of",
+	"terms": [
+		"stellarity:items/armor/floral/wearing_helmet",
+		"stellarity:items/armor/floral/wearing_chestplate",
+		"stellarity:items/armor/floral/wearing_leggings",
+		"stellarity:items/armor/floral/wearing_boots"
+	]
+}

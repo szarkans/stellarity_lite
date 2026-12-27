@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:all_of",
+	"terms": [
+		"stellarity:items/holding/spirit_dagger/mainhand",
+		"stellarity:items/holding/spirit_dagger/offhand"
+	]
+}

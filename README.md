@@ -1,9 +1,11 @@
 ![Stellarity lite title](https://cdn.modrinth.com/data/cached_images/9cbb36aa9b7f9fd0754f2cd98f9e18226f5d5cd2.png)
 
-This is a **fork** of [Stellarity](https://modrinth.com/datapack/stellarity) (made by **kohara**) - a datapack that completely overhauls **The End**, adding **23 new biomes**, redesigned **Strongholds** and **new structures** in The End!  
-This version contains only WorldGen part of it and is fully community-driven. **No support/bug-fixes/updates guaranteed.**
+This is a **fork** of [Stellarity](https://modrinth.com/datapack/stellarity) (originally created by **kohara**) — a data pack that overhauls **The End**, adding **23 new biomes**, redesigned **Strongholds**, **End Cities with Trial Chambers mechanics**, **new End structures**, and the **custom Ender Dragon ritual & fight**, without the full version's custom weapons, crafting altar, or gear overhaul.  
+Community-maintained. **No support or guaranteed updates.**
 
-### Try it yourself - <https://modrinth.com/datapack/stellarity-lite>
+### Download — <https://modrinth.com/datapack/stellarity-lite> · [GitHub Releases](https://github.com/szarkans/stellarity_lite/releases)
+
+> **One ZIP for Minecraft Java Edition 1.21.1 – 26.4.1** (`3.0.5.14+`): Minecraft automatically selects the matching overlays for your game version.
 
 ***
 
@@ -42,11 +44,11 @@ Strongholds have been redesigned completely. The walls of this fortress are home
 
 ![https://imgur.com/34PJ0oZ](https://imgur.com/34PJ0oZ.png)
 
-Strongholds are about 5x larger and feature huge amounts of the aforementioned Illagers who can also drop a few new items that might help you while fighting the Ender Dragon.
+Strongholds are about 5x larger and feature huge amounts of the aforementioned Illagers guarding the End Portal.
 
 ![https://i.imgur.com/fbg3HIb.png](https://i.imgur.com/fbg3HIb.png)
 
-End Cities have been redesigned from ground up in order to increase their difficulty and reinforce their position of endgame structures. Inspired by Trial Chambers, they are filled with Trial Spawners which spawn upgraded versions of the Overworld mobs and drop loot. Keys for the Vaults come from Trial Chambers in the Overworld; the Elytra Vault requires an Ominous Trial Key. Just in case the City Trials weren't difficult enough, almost every tower contains a protective End Crystal which prevents nearby players from placing or breaking blocks.
+End Cities have been redesigned from ground up in order to increase their difficulty and reinforce their position of endgame structures. Inspired by Trial Chambers, they are filled with Trial Spawners which spawn upgraded versions of the Overworld mobs and drop supplies. **Trial Keys and Ominous Trial Keys come from Trial Chambers in the Overworld** — ordinary vaults use Trial Keys, while ominous vaults and the ship's **Elytra Vault** require an **Ominous Trial Key**.
 
 ![https://i.imgur.com/ypTJ6bL.png](https://i.imgur.com/ypTJ6bL.png)
 
@@ -54,16 +56,34 @@ Both large and functional structures as well as small ambient ones have also bee
 
 </details>
 
+<details>
+<summary>Dragon Fight & Before You Go</summary>
+
+- **Overworld Endermen** drop Chorus Fruit instead of Ender Pearls. Get pearls from Endermen in the Nether (or villagers/bartering) before your first trip to The End.
+- **Manual first summon:** The first Ender Dragon fight does not start automatically. Find the chest near the center of the main island and place four End Crystals on the marked bedrock spots around the pedestal.
+- **Phases & rematch:** When the dragon becomes invulnerable, check the towers for revived crystals. After victory, wait for the exit portal to open before placing four fresh crystals for a rematch.
+
+</details>
+
 ## Installation
 
-### Singleplayer
-Just put datapack in `datapacks` folder!
+### Singleplayer (Data Pack ZIP)
+Keep `StellarityLite-3.0.5.14.zip` zipped and put it in your world's `datapacks` folder before first launch. Use only one copy of Stellarity Lite (do not combine it with full Stellarity).
 
-### Multiplayer
-Just put datapack in `datapacks` folder, and make sure to set `enable-command-blocks` to `true` in `server.properties` file
+### Multiplayer (Data Pack ZIP)
+Put `StellarityLite-3.0.5.14.zip` in the world's `datapacks` folder and make sure command blocks are enabled for End City generation:
 
-### Modded
-Just put mod in `mods` folder, duhh
+| Minecraft Java Edition | Setting |
+|---|---|
+| 1.21.1 – 1.21.8 | `enable-command-block=true` in `server.properties` |
+| 1.21.9 – 1.21.10 | `/gamerule commandBlocksEnabled true` |
+| 1.21.11 – 26.4.1 | `/gamerule minecraft:command_blocks_work true` |
+
+### Modded (JAR wrapper)
+Put `stellarity-lite-3.0.5.14.jar` in your `mods` folder. On **Fabric**, **Fabric API** (`fabric-resource-loader-v0`) is required.
+
+### Upgrading existing worlds
+Back up your world and test on a copy first. Terrain and structure fixes apply to newly generated chunks; already opened chests/vaults do not refill, and previously generated vaults may retain their old key requirement. Finish any active dragon fight before updating.
 
 ## Help
 If you need help with Stellarity: Lite - contact me at:  
@@ -74,13 +94,12 @@ If you need help with Stellarity: Lite - contact me at:
 If you want to learn more about **original** Stellarity - check out [its Modrinth page](https://modrinth.com/datapack/stellarity)
 
 <details>
-<summary>Current bugs</summary>
+<summary>Known notes</summary>
 
-Known bugs as of `3.0.5.9` version:  
-- Crystal beams not spawning on dragon summon on 1.21-1.21.1 versions (there's no fix unfortunately)
-- Lag spike on entering end portal for the first time
-  
-Found any other bugs? Contact `@szarkans` at Discord or `@szarkan` at Telegram.
+- Lag spike on entering the End portal for the first time while initial End chunks generate.
+- On servers with a low view distance, the victory return gateway finishes generating once its area is loaded.
+
+Found any bugs? Open an issue in [GitHub Issues](https://github.com/szarkans/stellarity_lite/issues) with your Minecraft version, loader, Lite version, and logs.
 </details>
 
 ***

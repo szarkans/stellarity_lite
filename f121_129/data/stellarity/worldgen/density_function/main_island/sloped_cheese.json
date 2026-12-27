@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:add",
+	"left": {
+		"type": "minecraft:add",
+		"left": "minecraft:end/islands",
+		"right": "stellarity:main_island/3d_noise"
+	},
+	"right": 0.55
+}

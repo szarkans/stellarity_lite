@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		"stellarity:items/armor/shulker/wearing_helmet",
+		"stellarity:items/armor/shulker/wearing_chestplate",
+		"stellarity:items/armor/shulker/wearing_leggings",
+		"stellarity:items/armor/shulker/wearing_boots"
+	]
+}

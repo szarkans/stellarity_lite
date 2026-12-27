@@ -1,0 +1,77 @@
+{
+  "fallback": "empty",
+  "elements": [
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/1/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/2/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/3/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/4/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/5/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/6/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/7/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "legacy_single_pool_element",
+        "location": "stellarity:shipwreck_sections/dunes/8/hull",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ]
+}

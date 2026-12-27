@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:replace_single_block",
+	"targets": [
+		{
+			"target": {
+				"predicate_type": "minecraft:tag_match",
+				"tag": "stellarity:_worldgen/endless_dunes/dune_replaceables"
+			},
+			"state": {
+				"id": "minecraft:dirt"
+			}
+		}
+	]
+}

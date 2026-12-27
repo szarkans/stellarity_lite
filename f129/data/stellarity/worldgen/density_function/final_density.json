@@ -1,0 +1,90 @@
+{
+  "type": "minecraft:squeeze",
+  "input": {
+    "type": "minecraft:mul",
+    "left": 0.1111111,
+    "right": {
+      "type": "minecraft:add",
+      "left": -0.2,
+      "right": {
+        "type": "minecraft:upscale",
+        "input": {
+          "type": "minecraft:blend_density",
+          "input": {
+            "type": "minecraft:add",
+            "left": -1.4,
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "from_coordinate": -10,
+                "to_coordinate": 27,
+                "from_value": 0,
+                "to_value": 1,
+                "axis": "y"
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": 1.4,
+                "right": {
+                  "type": "minecraft:add",
+                  "left": -0.1,
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:gradient",
+                      "from_coordinate": 105,
+                      "to_coordinate": 165,
+                      "from_value": 1,
+                      "to_value": 0,
+                      "axis": "y"
+                    },
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": 0.1,
+                      "right": {
+                        "type": "minecraft:range_choice",
+                        "input": "stellarity:main_island/avg",
+                        "min_inclusive": -1000000,
+                        "max_exclusive": 0.0019,
+                        "when_in_range": {
+                          "type": "minecraft:range_choice",
+                          "input": "stellarity:main_island/avg",
+                          "min_inclusive": -1000000,
+                          "max_exclusive": 0.0005,
+                          "when_in_range": "stellarity:main_island/island",
+                          "when_out_of_range": {
+                            "type": "minecraft:mul",
+                            "left": {
+                              "type": "minecraft:mul",
+                              "left": 320,
+                              "right": "stellarity:main_island/avg"
+                            },
+                            "right": "stellarity:main_island/sloped_cheese"
+                          }
+                        },
+                        "when_out_of_range": "stellarity:sloped_cheese"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x": {
+          "mode": "interpolate_linear",
+          "cell_size": 16
+        },
+        "y": {
+          "mode": "interpolate_linear",
+          "cell_size": 8
+        },
+        "z": {
+          "mode": "interpolate_linear",
+          "cell_size": 16
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+	"type": "minecraft:random_selector",
+	"features": [
+		{
+			"chance": 0.1,
+			"feature": {
+				"feature": {
+					"type": "minecraft:block_column",
+					"direction": "up",
+					"allowed_placement": {
+						"type": "minecraft:true"
+					},
+					"prioritize_tip": true,
+					"layers": [
+						{
+							"height": 1,
+							"provider": {
+								"type": "minecraft:simple",
+								"state": {
+									"id": "minecraft:end_stone"
+								}
+							}
+						},
+						{
+							"height": {
+								"type": "minecraft:uniform",
+								"min_inclusive": 0,
+								"max_inclusive": 3
+							},
+							"provider": {
+								"type": "minecraft:simple",
+								"state": {
+									"id": "minecraft:chorus_plant",
+									"properties": {
+										"down": "true",
+										"east": "false",
+										"north": "false",
+										"south": "false",
+										"up": "true",
+										"west": "false"
+									}
+								}
+							}
+						},
+						{
+							"height": 1,
+							"provider": {
+								"type": "minecraft:simple",
+								"state": {
+									"id": "minecraft:chorus_flower",
+									"properties": {
+										"age": "5"
+									}
+								}
+							}
+						}
+					]
+				},
+				"placement": [
+					{
+						"type": "minecraft:count",
+						"count": 16
+					},
+					{
+						"type": "minecraft:offset",
+						"x": 6,
+						"z": 6,
+						"y": 4
+					},
+					{
+						"type": "minecraft:block_predicate_filter",
+						"predicate": {
+							"type": "minecraft:all_of",
+							"predicates": [
+								{
+									"type": "minecraft:matching_blocks",
+									"offset": [
+										0,
+										1,
+										0
+									],
+									"blocks": [
+										"minecraft:air"
+									]
+								},
+								{
+									"type": "minecraft:matching_blocks",
+									"blocks": [
+										"minecraft:sand",
+										"minecraft:end_stone"
+									]
+								}
+							]
+						}
+					}
+				]
+			}
+		}
+	],
+	"default": {
+		"feature": {
+			"type": "minecraft:simple_block",
+			"to_place": {
+				"type": "minecraft:simple",
+				"state": {
+					"id": "minecraft:dead_bush"
+				}
+			}
+		},
+		"placement": [
+			{
+				"type": "minecraft:count",
+				"count": 24
+			},
+			{
+				"type": "minecraft:offset",
+				"x": 7,
+				"z": 7,
+				"y": 4
+			},
+			{
+				"type": "minecraft:block_predicate_filter",
+				"predicate": {
+					"type": "minecraft:all_of",
+					"predicates": [
+						{
+							"type": "minecraft:matching_blocks",
+							"blocks": [
+								"minecraft:air"
+							]
+						},
+						{
+							"type": "minecraft:would_survive",
+							"state": {
+								"id": "minecraft:dead_bush"
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

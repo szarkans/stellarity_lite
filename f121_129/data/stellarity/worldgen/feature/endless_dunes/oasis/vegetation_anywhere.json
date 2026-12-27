@@ -1,0 +1,42 @@
+{
+	"type": "minecraft:simple_block",
+	"to_place": {
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"weight": 5,
+				"data": {
+					"id": "minecraft:tall_grass"
+				}
+			},
+			{
+				"weight": 24,
+				"data": {
+					"id": "minecraft:short_grass"
+				}
+			},
+			{
+				"weight": 2,
+				"data": {
+					"id": "minecraft:acacia_leaves",
+					"properties": {
+						"distance": "1",
+						"persistent": "true",
+						"waterlogged": "false"
+					}
+				}
+			},
+			{
+				"weight": 1,
+				"data": {
+					"id": "minecraft:azalea_leaves",
+					"properties": {
+						"distance": "1",
+						"persistent": "true",
+						"waterlogged": "false"
+					}
+				}
+			}
+		]
+	}
+}

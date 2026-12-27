@@ -1,0 +1,74 @@
+{
+	"temperature": 0.5,
+	"downfall": 0.5,
+	"has_precipitation": false,
+	"effects": {
+		"sky_color": 0,
+		"fog_color": 0,
+		"water_color": 5261169,
+		"water_fog_color": 3156295,
+		"grass_color": 4994644,
+		"foliage_color": 5585503,
+		"ambient_sound": {
+			"sound_id": "stellarity:ambient.end.dark"
+		},
+		"mood_sound": {
+			"sound": "minecraft:ambient.cave",
+			"tick_delay": 1100,
+			"block_search_extent": 6,
+			"offset": 2
+		},
+		"additions_sound": {
+			"sound": "ambient.nether_wastes.additions",
+			"tick_chance": 0.0111
+		},
+		"particle": {
+			"options": {
+				"type": "ash"
+			},
+			"probability": 0.0055
+		}
+	},
+	"carvers": [],
+	"features": [
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[],
+		[]
+	],
+	"attributes": {
+		"minecraft:gameplay/natural_mob_spawns": {
+			"spawns_by_category": {
+				"monster": [
+					{
+						"type": "minecraft:enderman",
+						"weight": 40,
+						"count": 4
+					},
+					{
+						"type": "minecraft:skeleton",
+						"weight": 5,
+						"count": {
+							"type": "minecraft:uniform",
+							"min_inclusive": 2,
+							"max_inclusive": 3
+						}
+					}
+				],
+				"creature": [],
+				"ambient": [],
+				"underground_water_creature": [],
+				"water_creature": [],
+				"water_ambient": [],
+				"misc": []
+			},
+			"spawn_costs": {}
+		}
+	}
+}

@@ -17,4 +17,3 @@ particle minecraft:large_smoke ~ ~ ~ 0 0 0 0.15 10
 scoreboard players set #effect.duration stellarity.misc 120
 scoreboard players set #effect.level stellarity.misc 1
 
-execute if score #difficulty stellarity.misc matches 3 as @a[distance=..3] run function stellarity:utils/status_effects/voided/apply

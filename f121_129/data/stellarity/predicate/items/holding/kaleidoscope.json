@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:netherite_axe"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"kaleidoscope\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:netherite_axe"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"kaleidoscope\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

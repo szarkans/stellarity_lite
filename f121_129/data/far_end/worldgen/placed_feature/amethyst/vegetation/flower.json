@@ -1,0 +1,31 @@
+{
+	"feature": "far_end:amethyst/vegetation/flower",
+	"placement": [
+		{
+			"type": "count_on_every_layer",
+			"count": 1
+		},
+		{
+			"type": "minecraft:count",
+			"count": 40
+		},
+		{
+			"type": "minecraft:offset",
+			"x": 5,
+			"z": 5,
+			"y": 2
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:air"
+				]
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

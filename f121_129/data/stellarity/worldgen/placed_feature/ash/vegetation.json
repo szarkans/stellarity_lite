@@ -1,0 +1,48 @@
+{
+	"feature": "stellarity:ash/vegetation",
+	"placement": [
+		{
+			"type": "minecraft:count_on_every_layer",
+			"count": 30
+		},
+		{
+			"type": "minecraft:count",
+			"count": 2
+		},
+		{
+			"type": "minecraft:offset",
+			"x": 5,
+			"z": 5,
+			"y": 3
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:all_of",
+				"predicates": [
+					{
+						"type": "minecraft:matching_blocks",
+						"blocks": [
+							"minecraft:air"
+						]
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [
+							0,
+							-1,
+							0
+						],
+						"blocks": [
+							"minecraft:grass_block",
+							"minecraft:mud"
+						]
+					}
+				]
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

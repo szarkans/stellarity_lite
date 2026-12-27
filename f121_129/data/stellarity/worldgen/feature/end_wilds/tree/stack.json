@@ -1,0 +1,355 @@
+{
+	"type": "minecraft:sequence",
+	"features": [
+		{
+			"feature": {
+				"type": "minecraft:tree",
+				"ignore_vines": true,
+				"minimum_size": {
+					"type": "minecraft:two_layers_feature_size"
+				},
+				"trunk_provider": {
+					"type": "minecraft:simple",
+					"state": {
+						"id": "minecraft:oak_log",
+						"properties": {
+							"axis": "y"
+						}
+					}
+				},
+				"foliage_provider": {
+					"type": "minecraft:weighted",
+					"entries": [
+						{
+							"weight": 5,
+							"data": {
+								"id": "minecraft:acacia_leaves",
+								"properties": {
+									"distance": "1",
+									"persistent": "false",
+									"waterlogged": "false"
+								}
+							}
+						},
+						{
+							"weight": 1,
+							"data": {
+								"id": "minecraft:air"
+							}
+						}
+					]
+				},
+				"trunk_placer": {
+					"type": "minecraft:mega_jungle_trunk_placer",
+					"base_height": 18,
+					"height_rand_a": 0,
+					"height_rand_b": 3
+				},
+				"foliage_placer": {
+					"type": "minecraft:random_spread_foliage_placer",
+					"radius": 4,
+					"offset": 0,
+					"foliage_height": 2,
+					"leaf_placement_attempts": 200
+				},
+				"decorators": [],
+				"below_trunk_provider": {
+					"type": "minecraft:simple",
+					"state": {
+						"id": "minecraft:oak_wood",
+						"properties": {
+							"axis": "y"
+						}
+					}
+				}
+			},
+			"placement": [
+				{
+					"type": "minecraft:block_predicate_filter",
+					"predicate": {
+						"type": "minecraft:matching_blocks",
+						"offset": [
+							0,
+							-1,
+							0
+						],
+						"blocks": [
+							"minecraft:grass_block"
+						]
+					}
+				}
+			]
+		},
+		{
+			"feature": {
+				"type": "minecraft:random_selector",
+				"features": [
+					{
+						"chance": 0.6,
+						"feature": {
+							"feature": "stellarity:end_wilds/tree/base",
+							"placement": [
+								{
+									"type": "minecraft:count",
+									"count": 50
+								},
+								{
+									"type": "minecraft:offset",
+									"x": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"z": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"y": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									}
+								},
+								{
+									"type": "minecraft:block_predicate_filter",
+									"predicate": {
+										"type": "minecraft:all_of",
+										"predicates": [
+											{
+												"type": "minecraft:matching_blocks",
+												"offset": [
+													0,
+													-1,
+													0
+												],
+												"blocks": [
+													"minecraft:grass_block"
+												]
+											},
+											{
+												"type": "minecraft:any_of",
+												"predicates": [
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															-1,
+															0,
+															-1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															-1,
+															0,
+															0
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															-1,
+															0,
+															1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															0,
+															0,
+															-1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															0,
+															0,
+															1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															1,
+															0,
+															-1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															1,
+															0,
+															0
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													},
+													{
+														"type": "minecraft:matching_blocks",
+														"offset": [
+															1,
+															0,
+															1
+														],
+														"blocks": [
+															"minecraft:oak_log",
+															"minecraft:oak_wood"
+														]
+													}
+												]
+											}
+										]
+									}
+								}
+							]
+						}
+					},
+					{
+						"chance": 0.6,
+						"feature": {
+							"feature": "stellarity:end_wilds/tree/middle",
+							"placement": [
+								{
+									"type": "minecraft:count",
+									"count": 4
+								},
+								{
+									"type": "minecraft:offset",
+									"x": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"z": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"y": 0
+								},
+								{
+									"type": "minecraft:offset",
+									"x": 0,
+									"z": 0,
+									"y": 3
+								},
+								{
+									"type": "minecraft:block_predicate_filter",
+									"predicate": {
+										"type": "minecraft:matching_blocks",
+										"offset": [
+											0,
+											-1,
+											0
+										],
+										"blocks": [
+											"minecraft:oak_wood",
+											"minecraft:oak_log"
+										]
+									}
+								}
+							]
+						}
+					},
+					{
+						"chance": 0.6,
+						"feature": {
+							"feature": "stellarity:end_wilds/tree/top",
+							"placement": [
+								{
+									"type": "minecraft:count",
+									"count": 3
+								},
+								{
+									"type": "minecraft:offset",
+									"x": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"z": {
+										"type": "minecraft:trapezoid",
+										"min": -2,
+										"max": 2,
+										"plateau": 0
+									},
+									"y": 0
+								},
+								{
+									"type": "minecraft:offset",
+									"x": 0,
+									"z": 0,
+									"y": 9
+								},
+								{
+									"type": "minecraft:block_predicate_filter",
+									"predicate": {
+										"type": "minecraft:matching_blocks",
+										"offset": [
+											0,
+											-1,
+											0
+										],
+										"blocks": [
+											"minecraft:oak_wood",
+											"minecraft:oak_log"
+										]
+									}
+								}
+							]
+						}
+					}
+				],
+				"default": {
+					"feature": {
+						"type": "minecraft:no_op",
+						"config": {}
+					},
+					"placement": []
+				}
+			},
+			"placement": [
+				{
+					"type": "minecraft:count",
+					"count": 64
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:rotten_flesh"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"living_flesh\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:rotten_flesh"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"living_flesh\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

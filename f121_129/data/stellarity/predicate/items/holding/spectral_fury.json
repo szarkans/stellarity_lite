@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:any_of",
+	"terms": [
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"mainhand": {
+						"items": [
+							"minecraft:bow"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"spectral_fury\"}"
+						}
+					}
+				}
+			}
+		},
+		{
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"equipment": {
+					"offhand": {
+						"items": [
+							"minecraft:bow"
+						],
+						"predicates": {
+							"minecraft:custom_data": "{stellarity.special_item:\"spectral_fury\"}"
+						}
+					}
+				}
+			}
+		}
+	]
+}

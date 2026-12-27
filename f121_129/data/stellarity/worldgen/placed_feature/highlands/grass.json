@@ -1,0 +1,52 @@
+{
+	"feature": "stellarity:highlands/grass",
+	"placement": [
+		{
+			"type": "minecraft:count_on_every_layer",
+			"count": 7
+		},
+		{
+			"type": "minecraft:count",
+			"count": 96
+		},
+		{
+			"type": "minecraft:offset",
+			"x": 7,
+			"z": 7,
+			"y": 4
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:all_of",
+				"predicates": [
+					{
+						"type": "minecraft:would_survive",
+						"offset": [
+							0,
+							0,
+							0
+						],
+						"state": {
+							"id": "minecraft:short_grass"
+						}
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [
+							0,
+							0,
+							0
+						],
+						"blocks": [
+							"minecraft:air"
+						]
+					}
+				]
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}
